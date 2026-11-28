@@ -382,7 +382,7 @@ footer{padding-block:0 110px;font-size:13px;color:var(--muted);text-align:center
     </form>
 
     <section class="block success" id="successBox" hidden>
-      <h2>धन्यवाद! आपका सहयोग दर्ज हो गया।</h2>
+      <h2 id="doneTitle">धन्यवाद! आपका सहयोग दर्ज हो गया।</h2>
       <p style="margin:0" id="successLine"></p>
       <pre id="msgText"></pre>
       <div class="row">
@@ -643,17 +643,25 @@ $('pledgeForm').addEventListener('submit',async e=>{e.preventDefault();const d=c
   const btn=$('submitBtn');btn.disabled=true;btn.textContent='दर्ज हो रहा है…';
   try{let id='';
     if(CONFIG.SCRIPT_URL){
-      const r=await fetch(CONFIG.SCRIPT_URL,{method:'POST',body:JSON.stringify(d)});const j=await r.json();
+      let j=null;
+      try{const r=await fetch(CONFIG.SCRIPT_URL,{method:'POST',body:JSON.stringify(d)});j=await r.json();}catch(netErr){j=null}
+      if(!j){showDone(d,'',false);return}
       if(j.taken)applyTaken(j.taken);
       if(!j.ok){if(j.error==='taken')throw new Error('आपका चुना कोई पुरस्कार अभी-अभी किसी और ने ले लिया। कृपया दूसरा रिक्त पुरस्कार चुनें।');
         throw new Error('सहयोग दर्ज नहीं हो सका। कृपया कुछ देर बाद फिर प्रयास करें।')}
-      id=j.id;$('successLine').textContent='आपका सहयोग आयोजन समिति की सूची में दर्ज हो गया है। नीचे का संदेश अपने रिकॉर्ड हेतु रखें।';
+      id=j.id;$('doneTitle').textContent='धन्यवाद! आपका सहयोग दर्ज हो गया।';$('successLine').textContent='आपका सहयोग आयोजन समिति की सूची में दर्ज हो गया है। नीचे का संदेश अपने रिकॉर्ड हेतु रखें।';
     }else{$('successLine').textContent='यह संदेश आयोजन समिति / ब्लॉक अध्यक्ष को व्हाट्सऐप पर भेजें, तभी आपका सहयोग दर्ज होगा।'}
     const msg=message(d,id);$('msgText').textContent=msg;
     $('waShare').href='https://wa.me/'+(CONFIG.WHATSAPP_TO||'')+'?text='+encodeURIComponent(msg);
     $('pledgeForm').hidden=true;$('successBox').hidden=false;$('bar').hidden=true;scrollTo({top:0,behavior:'smooth'});
   }catch(err){$('formErr').textContent=err.message||'सहयोग दर्ज नहीं हो सका। इंटरनेट जाँचें।'}
   finally{btn.disabled=false;btn.textContent='सहयोग दर्ज करें'}});
+function showDone(d,id,saved){
+  $('doneTitle').textContent=saved?'धन्यवाद! आपका सहयोग दर्ज हो गया।':'धन्यवाद! बस एक कदम बाकी है।';
+  $('successLine').textContent=saved?'आपका सहयोग आयोजन समिति की सूची में दर्ज हो गया है।':'इंटरनेट या सर्वर की समस्या के कारण आपकी जानकारी ऑनलाइन सूची में अपने-आप दर्ज नहीं हो सकी। कृपया नीचे “व्हाट्सऐप पर भेजें” दबाकर यह संदेश संपर्क अधिकारी को भेज दें, आपका सहयोग दर्ज कर लिया जाएगा।';
+  const msg=message(d,id);$('msgText').textContent=msg;
+  $('waShare').href='https://wa.me/'+(CONFIG.WHATSAPP_TO||'')+'?text='+encodeURIComponent(msg);
+  $('pledgeForm').hidden=true;$('successBox').hidden=false;$('bar').hidden=true;scrollTo({top:0,behavior:'smooth'});}
 $('copyMsg').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('msgText').textContent);$('copyState').textContent='कॉपी हो गया।'}
   catch(_){const r=document.createRange();r.selectNodeContents($('msgText'));const s=getSelection();s.removeAllRanges();s.addRange(r);$('copyState').textContent='संदेश चुना गया है, कॉपी करें।'}});
 $('newPledge').addEventListener('click',()=>{$('pledgeForm').reset();state.selected.clear();state.person=null;state.type='';$('prizeBox').hidden=true;$('supportBox').hidden=true;
