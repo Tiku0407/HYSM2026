@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>हल्बा युवा शक्ति महोत्सव 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: उत्सव का निमंत्रण — गर्व, अपनापन, साफ़ जानकारी
+   IDEA: सोने की किनारी और गेंदे की माला से सजा उत्सव-पट
+   PICTURE: महोत्सव का आधिकारिक प्रतीक-चिह्न (emblem), सोने की किनारी वाले गोले में
+   COLOUR and TYPE: प्रतीक-चिह्न के रंग — गहरा हरा प्रमुख, मरून रिबन सहायक, सुनहरा व गेंदा-नारंगी उच्चारण; Yatra One + Mukta
+   LAYOUT: पूरी चौड़ाई के गेरू बैंड, बीच में सफ़ेद पन्ने; फ़ोन पर सब एक कॉलम */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#08190f);--ink:light-dark(#16201a,#f3efe2);--mute:light-dark(#55625a,#b9c4b6);
+--ochre:light-dark(#8a1c12,#a3261a);--ochre2:#0c3a1f;--lime:#fff8e6;--grn:#0f4527;--or:#f08a1c;
+--hal:#f2c14e;--card:light-dark(#f6f8f1,#10291a);--line:light-dark(#e2e8d8,#1f4a30)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Mukta",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Yatra One","Mukta",serif;font-weight:400;line-height:1.15;text-wrap:balance;margin:0 0 .4em}
+h2{font-size:clamp(30px,4.4vw,44px);color:var(--ochre)}
+:root[data-theme=dark] h2{color:var(--hal)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) h2{color:var(--hal)}}
+h3{font-size:22px}
+a{color:inherit}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.lede{color:var(--mute);max-width:62ch;margin:0 0 24px}
+pre,.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:64px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* नेविगेशन */
+nav{position:sticky;top:0;z-index:5;background:var(--ochre);color:var(--lime);border-bottom:2px solid var(--hal)}
+nav img{width:34px;height:34px;align-self:center;flex:none;margin-right:4px}
+nav .scroll{display:flex;gap:4px;max-width:1180px;margin:0 auto;padding:0 max(5vw,10px)}
+nav a{text-decoration:none;padding:12px 12px;font-weight:600;font-size:15px;white-space:nowrap;border-bottom:3px solid transparent}
+nav a:hover,nav a:focus-visible{border-color:var(--hal);outline:none}
+/* हीरो */
+.hero{background:radial-gradient(ellipse at 75% 40%,#1c6a3a 0%,#0f4527 45%,#082c17 100%);color:var(--lime);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center}
+.greet{font-size:15px;opacity:.9;margin:0 0 10px}
+.hero h1{font-size:clamp(40px,6.4vw,74px);line-height:1.04;margin-bottom:10px;color:var(--hal);text-shadow:0 2px 0 #5a1a08}
+.ed{display:inline-block;background:linear-gradient(#f7d77c,#e2a92c);color:#3a1608;border:1px solid #fff3c4;font-weight:800;border-radius:6px;padding:2px 12px;margin-bottom:18px;font-size:16px}
+.facts{display:grid;gap:6px;margin:0 0 22px;font-size:19px}
+.facts b{color:var(--hal);font-weight:800}
+.cd{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.cd div{background:var(--ochre);border:1.5px solid var(--hal);border-radius:10px;padding:8px 12px;text-align:center;min-width:72px}
+.cd b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.cd span{font-size:13px;opacity:.85}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:10px 20px;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid var(--hal);font-size:16px;cursor:pointer;font-family:inherit}
+.btn.p{background:var(--hal);color:#3a1608}.btn.g{color:var(--hal);background:rgba(0,0,0,.2)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.art{width:100%;max-width:520px;margin-left:auto;aspect-ratio:1/1}
+.art img{width:100%;height:100%;display:block;border-radius:50%;object-fit:cover;border:5px solid var(--hal);box-shadow:0 0 0 3px #8a1c12,0 20px 50px rgba(0,0,0,.45)}
+.border{height:20px;background:var(--or);background-image:radial-gradient(circle at 10px 10px,var(--hal) 5px,var(--or) 6px,var(--or) 8px,#c9561a 9px,transparent 10px);background-size:20px 20px}
+/* परिचय */
+.badge{width:100%;max-width:340px;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;margin:0 auto 16px;border-radius:50%;border:4px solid var(--hal);box-shadow:0 0 0 2px var(--grn)}
+.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+.quote{font-family:"Yatra One",serif;font-size:24px;line-height:1.35;color:var(--ochre);border-left:4px solid var(--hal);padding:4px 0 4px 18px;margin:20px 0 0}
+:root[data-theme=dark] .quote{color:var(--hal)}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.stat b{display:block;font-family:"Yatra One",serif;font-size:clamp(28px,4vw,38px);line-height:1.1;color:var(--ochre);white-space:nowrap}
+:root[data-theme=dark] .stat b{color:var(--hal)}
+.stat span{color:var(--mute);font-size:15px}
+/* समयरेखा */
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.tl li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:20px;padding:16px 0;border-top:1px solid var(--line)}
+.tl time{font-family:"Yatra One",serif;font-size:21px;color:var(--ochre);line-height:1.25}
+:root[data-theme=dark] .tl time{color:var(--hal)}
+.tl h3{margin:0 0 2px;font-family:"Mukta";font-weight:800;font-size:19px}
+.tl p{margin:0;color:var(--mute)}
+.tl li.big{background:var(--card);border-left:4px solid var(--or);border-radius:12px;padding-inline:14px;border-top-color:transparent;margin-top:4px}
+/* तालिकाएँ */
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.chip{min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px "Mukta",sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ochre);border-color:var(--ochre);color:#fff}
+.chip:focus-visible{outline:3px solid var(--hal);outline-offset:2px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{padding:11px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--mute);font-weight:600}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+td.n:nth-of-type(2) .amt{font-weight:800;color:var(--ochre)}
+:root[data-theme=dark] td.n:nth-of-type(2) .amt{color:var(--hal)}
+td.n{line-height:1.3}.amt{display:block}.don{display:block;font-size:13px;color:var(--mute);white-space:normal;margin-top:2px;max-width:16em;margin-left:auto}a.don.open{color:var(--or);font-weight:600}
+.mcard li span small{display:block;font-size:13px;opacity:.85}
+.mcard a.mo{margin:2px 0 0;color:var(--hal);font-size:13px}
+td .tag{display:inline-block;font-size:13px;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:0 8px;white-space:nowrap}
+.sum{margin:14px 0 0;color:var(--mute);font-size:15px}
+.sum b{color:var(--ink)}
+/* मैराथन */
+.mara{background:radial-gradient(ellipse at 20% 0%,#1c6a3a,#0b3a1f 70%);color:var(--lime)}
+.mara h2{color:var(--hal)!important}
+.mara .lede{color:#d9e6d4}
+.mgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.mcard{background:rgba(0,0,0,.22);border:1.5px solid rgba(242,193,78,.55);border-radius:16px;padding:18px}
+.mcard h3{color:var(--hal)}
+.mcard ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr)}
+.mcard li{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:6px 0;border-bottom:1px dashed rgba(255,255,255,.22)}
+.mcard li b{white-space:nowrap;font-variant-numeric:tabular-nums}
+.note{display:inline-block;margin-top:18px;background:var(--or);color:#3a1608;font-weight:800;padding:8px 14px;border-radius:10px}
+/* सम्मान */
+.aw{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;counter-reset:a}
+.aw article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;counter-increment:a}
+.aw h3{font-family:"Mukta";font-weight:800;font-size:18px;margin:0 0 6px;display:flex;gap:10px;align-items:baseline}
+.aw h3::before{content:counter(a);font-family:"Yatra One";color:var(--ochre);font-size:26px;line-height:1}
+:root[data-theme=dark] .aw h3::before{color:var(--hal)}
+.aw p{margin:0;color:var(--mute);font-size:15px}
+.info{margin-top:18px;padding:14px 16px;border-radius:12px;border:1.5px dashed var(--ochre);font-size:16px}
+/* सहयोग */
+.help{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.hc{border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:10px;background:var(--bg)}
+.hc h3{color:var(--ochre);margin:0}
+:root[data-theme=dark] .hc h3{color:var(--hal)}
+.hc p{margin:0;color:var(--mute);font-size:15px;flex:1}
+.hc .btn{align-self:flex-start;border-color:var(--ochre);background:var(--ochre);color:#fff}
+.upi{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-weight:800;font-size:18px}
+.upi code{background:var(--card);border:1px solid var(--line);padding:4px 10px;border-radius:8px;overflow-wrap:anywhere}
+.copy{min-height:44px;padding:6px 14px;border-radius:999px;border:1.5px solid var(--ochre);background:transparent;color:var(--ink);font:600 15px "Mukta";cursor:pointer}
+.thanks{margin-top:22px;background:var(--card);border-radius:14px;padding:18px 20px}
+/* आयोजक */
+.org{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.org div{border-top:4px solid var(--grn);background:var(--card);border-radius:0 0 14px 14px;padding:18px}
+.org h3{font-size:22px}
+.org p{margin:0;color:var(--mute)}
+footer{background:var(--ochre);color:var(--lime);text-align:center;border-top:4px solid var(--hal)}
+footer img{width:84px;height:84px;margin-bottom:8px}
+footer .sl{font-family:"Yatra One";font-size:clamp(24px,3.4vw,34px);color:var(--hal);margin:0 0 6px}
+footer p{margin:4px 0}
+footer small{opacity:.75;font-size:13px}
+@media(max-width:860px){.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}.art{max-height:360px;max-width:420px;margin:0 auto;order:-1}}
+@media(max-width:600px){.mgrid,.org{grid-template-columns:minmax(0,1fr)}.tl li{grid-template-columns:minmax(0,1fr);gap:2px}
+table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start!important}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;color:var(--mute);font-size:14px}.stack td:empty{display:none}.stack td:first-child{padding-inline-start:0;font-weight:800;font-size:17px}.stack td:first-child::before{display:none}.stack .don{margin-left:0}}
+@media(max-width:400px){.mcard ol{grid-template-columns:minmax(0,1fr)}.cd div{min-width:62px;padding:6px 8px}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="hero band" id="top">
+ <div class="wrap">
+  <div>
+   <p class="greet">समस्त सगाजनों को सादर जय जोहार · जय दँतेश्वरी मैया</p>
+   <h1>हल्बा युवा शक्ति महोत्सव 2026</h1>
+   <span class="ed">अष्टम संस्करण</span>
+   <div class="facts">
+    <div><b>28 – 30 दिसंबर 2026</b> · तीन दिवसीय आयोजन</div>
+    <div>दल्ली-राजहरा, जिला बालोद (छत्तीसगढ़)</div>
+   </div>
+   <div class="cd" id="cd" aria-live="polite">
+    <div><b id="cdD">–</b><span>दिन</span></div>
+    <div><b id="cdH">–</b><span>घंटे</span></div>
+    <div><b id="cdM">–</b><span>मिनट</span></div>
+   </div>
+   <div class="btns">
+    <a class="btn p" href="#sahyog">सहयोग करें</a>
+    <a class="btn g" href="#khel">प्रतियोगिताएँ देखें</a>
+   </div>
+  </div>
+  <div class="art"><img src="images/emblem.jpg" alt="हल्बा युवा शक्ति महोत्सव 2026 का प्रतीक-चिह्न: अष्टम संस्करण, लोक नृत्य, कबड्डी, दौड़ और अभय संस्था का चिह्न" width="760" height="760"></div>
+ </div>
+</header>
+<div class="border" aria-hidden="true"></div>
+
+<nav aria-label="पृष्ठ के भाग"><div class="scroll">
+ <img src="images/abhay-logo.png" alt="अभय" width="160" height="160">
+ <a href="#parichay">परिचय</a><a href="#tithi">तिथियाँ</a><a href="#khel">खेलकूद</a><a href="#sanskriti">सांस्कृतिक</a><a href="#marathon">हाफ मैराथन</a><a href="#samman">सम्मान</a><a href="#sahyog">सहयोग</a><a href="#aayojak">आयोजक</a>
+</div></nav>
+
+<section class="band" id="parichay"><div class="wrap two">
+ <div>
+  <h2>महोत्सव का परिचय</h2>
+  <p>“अभय” हल्बा–हल्बी यूथ विकास एसोसिएशन एवं अखिल भारतीय हल्बा–हल्बी आदिवासी समाज छत्तीसगढ़ केन्द्रीय महासभा, बालोद के संयुक्त तत्वाधान में प्रत्येक वर्ष “हल्बा युवा शक्ति महोत्सव” का सफल आयोजन किया जाता रहा है। यह महोत्सव समाज के युवाओं को एकता, संस्कृति और स्वाभिमान से जोड़ने वाला एक सशक्त मंच बन चुका है।</p>
+  <p>इसी परंपरा को आगे बढ़ाते हुए यह तीन दिवसीय आयोजन 28 से 30 दिसंबर 2026 तक दल्ली-राजहरा में होगा, जिसमें समाज के विभिन्न क्षेत्रों के युवा, महिलाएँ और वरिष्ठजन खेल, संस्कृति, शिक्षा और सेवा के माध्यम से नई सामाजिक ऊर्जा का संचार करेंगे।</p>
+  <p>महोत्सव का उद्देश्य हल्बा समाज के युवाओं और सामाजिक जनों को एक सूत्र में बाँधना, सभी महासभा क्षेत्रों की सांस्कृतिक विरासत को एक मंच पर लाना और आपसी सहभागिता व बहुमुखी विकास की दिशा में सबको एकजुट करना है।</p>
+  <p class="quote">“छोटे कदम, बड़ा बदलाव — यही है हल्बा युवा शक्ति महोत्सव की पहचान।”</p>
+ </div>
+ <div><img class="badge" src="images/badge.jpg" alt="अष्टम संस्करण 08 — हल्बा युवा शक्ति महोत्सव 2026 बैज" width="640" height="640" loading="lazy"><div class="stats" id="stats"></div></div>
+</div></section>
+
+<section class="band" id="tithi" style="padding-top:0"><div class="wrap">
+ <h2>महत्वपूर्ण तिथियाँ</h2>
+ <p class="lede">उद्घाटन से समापन समारोह तक का क्रम।</p>
+ <ol class="tl">
+  <li class="big"><time>28 दिसंबर<br>प्रातः 10:00</time><div><h3>भव्य उद्घाटन</h3><p>हल्बा युवा शक्ति महोत्सव 2026 का शुभारंभ, दल्ली-राजहरा।</p></div></li>
+  <li><time>28 – 30 दिसंबर</time><div><h3>खेलकूद, सांस्कृतिक प्रस्तुतियाँ एवं हाफ मैराथन</h3><p>जिला स्तरीय प्रतियोगिताएँ, पारंपरिक प्रस्तुतियाँ और सामाजिक विषयों पर प्रेरक चर्चाएँ।</p></div></li>
+  <li class="big"><time>30 दिसंबर<br>शाम</time><div><h3>समापन एवं पुरस्कार वितरण</h3><p>सभी पुरस्कार व प्रमाण पत्र केवल समापन समारोह में दिए जाएँगे, साथ ही हल्बा युवा शक्ति सम्मान समारोह होगा। नववर्ष का स्वागत रंगारंग सांस्कृतिक प्रस्तुतियों के साथ।</p></div></li>
+ </ol>
+</div></section>
+
+<section class="band" id="khel" style="background:var(--card)"><div class="wrap">
+ <h2>खेलकूद प्रतियोगिताएँ</h2>
+ <p class="lede">16 प्रतियोगिताएँ, हर एक में प्रथम, द्वितीय और तृतीय स्थान के लिए नकद पुरस्कार। हर राशि के नीचे पुरस्कार दाता का नाम है।</p>
+ <div class="chips" role="group" aria-label="वर्ग चुनें" id="chips"></div>
+ <table class="stack" id="tKhel"><thead><tr><th>प्रतियोगिता</th><th class="n">प्रथम</th><th class="n">द्वितीय</th><th class="n">तृतीय</th></tr></thead><tbody></tbody></table>
+</div></section>
+
+<section class="band" id="sanskriti"><div class="wrap">
+ <h2>सांस्कृतिक कार्यक्रम</h2>
+ <p class="lede">हल्बा जनजाति की लोक परंपरा, गीत-संगीत और जीवनशैली का उत्सव।</p>
+ <table class="stack" id="tSans"><thead><tr><th>कार्यक्रम</th><th class="n">प्रथम</th><th class="n">द्वितीय</th><th class="n">तृतीय</th></tr></thead><tbody></tbody></table>
+</div></section>
+
+<section class="band mara" id="marathon"><div class="wrap">
+ <h2>सामाजिक समरसता हाफ मैराथन</h2>
+ <p class="lede">पुरुष और महिला वर्ग में प्रथम से दशम स्थान तक नकद पुरस्कार, पुरस्कार दाताओं के नाम सहित।</p>
+ <div class="mgrid" id="mgrid"></div>
+ <span class="note">सभी जाति/समुदाय के लिए खुली दौड़, उम्र का कोई बंधन नहीं</span>
+</div></section>
+
+<section class="band" id="samman"><div class="wrap">
+ <h2>हल्बा युवा शक्ति सम्मान</h2>
+ <p class="lede">समाज के उन प्रतिभाशाली और प्रेरणास्रोत व्यक्तियों का सम्मान, जिन्होंने अपने-अपने क्षेत्र में उत्कृष्ट योगदान दिया है।</p>
+ <div class="aw" id="aw"></div>
+ <p class="info"><b>नोट:</b> इन सम्मानों के लिए प्रविष्टियाँ ब्लॉक अध्यक्ष द्वारा अनुशंसित होना आवश्यक है। <b>प्रत्येक ब्लॉक से मात्र 02 प्रविष्टियाँ ही मान्य की जाएँगी।</b> निर्धारित पंजीयन प्रपत्र में नाम, पिता का नाम, वर्तमान पता और मोबाइल/व्हाट्सअप नंबर भरकर ब्लॉक अध्यक्ष के हस्ताक्षर एवं सील के साथ भेजें।</p>
+</div></section>
+
+<section class="band" id="sahyog" style="background:var(--card)"><div class="wrap">
+ <h2>सहयोग करें</h2>
+ <p class="lede">इस महोत्सव को सफल बनाने में आपका हर छोटा-बड़ा योगदान अमूल्य है और सम्मान के साथ दर्ज किया जाएगा।</p>
+ <div class="help">
+  <div class="hc">
+   <h3>आर्थिक सहयोग</h3>
+   <p>बैंक विवरण और QR कोड देखें। भुगतान से पहले खाताधारक का नाम <b>ABHAYA HALBA HALBI YOUTH VIKAS ASSOCIATION</b> अवश्य जाँच लें।</p>
+   <div class="upi">UPI: <code id="upi">abhayahalba@sbi</code><button class="copy" id="cp" type="button">कॉपी करें</button></div>
+   <a class="btn" href="https://claude.ai/artifact/RWkvrvZwWLR5qJPxgCFoFg" target="_blank" rel="noopener">बैंक विवरण व QR</a>
+  </div>
+  <div class="hc">
+   <h3>पुरस्कार दाता बनें</h3>
+   <p>किसी प्रतियोगिता का प्रथम, द्वितीय या तृतीय पुरस्कार अपने या अपने परिजनों के नाम से प्रायोजित करें।</p>
+   <a class="btn" href="https://tiku0407.github.io/HYSM2026/" target="_blank" rel="noopener">पुरस्कार प्रायोजित करें</a>
+  </div>
+  <div class="hc">
+   <h3>खिलाड़ी पंजीयन</h3>
+   <p>ब्लॉक अध्यक्ष अपने ब्लॉक के चयनित खिलाड़ियों की अंतिम सूची 15 दिसंबर तक ऑनलाइन जमा करें।</p>
+   <a class="btn" href="https://tiku0407.github.io/halba-khiladi-panjiyan/" target="_blank" rel="noopener">पंजीयन फ़ॉर्म</a>
+  </div>
+ </div>
+ <div class="thanks">वर्ष 2016 से अब तक महोत्सव के सभी पुरस्कार दाताओं, सहयोगियों और स्वयंसेवकों का हार्दिक आभार। आपके सहयोग से ही यह महोत्सव आठवें वर्ष तक पहुँचा है।</div>
+</div></section>
+
+<section class="band" id="aayojak"><div class="wrap">
+ <h2>आयोजक</h2>
+ <div class="org">
+  <div><h3>“अभय” हल्बा–हल्बी यूथ विकास एसोसिएशन</h3><p>शिक्षा, करियर मार्गदर्शन, संस्कृति, खेल और सामाजिक सेवा के माध्यम से हल्बा-हल्बी समाज के युवाओं का सशक्तिकरण।</p></div>
+  <div><h3>अखिल भारतीय हल्बा–हल्बी आदिवासी समाज</h3><p>छत्तीसगढ़ केन्द्रीय महासभा, बालोद। प्रतियोगिताओं व पंजीयन की जानकारी के लिए अपने ब्लॉक अध्यक्ष या महासभा मुख्यालय से संपर्क करें।</p></div>
+ </div>
+</div></section>
+
+<footer class="band">
+ <img src="images/abhay-logo.png" alt="अभय हल्बा-हल्बी यूथ विकास एसोसिएशन का चिह्न" width="160" height="160" loading="lazy">
+ <p class="sl">जय युवा • जय शक्ति • जय हल्बा</p>
+ <p>हमर समाज – हमर गौरव – हमर भविष्य</p>
+ <p>हल्बा युवा शक्ति महोत्सव – संस्कृति, सम्मान और संकल्प का संगम</p>
+ <small>28–30 दिसंबर 2026 · दल्ली-राजहरा, जिला बालोद</small>
+</footer>
+
+<script>
+{
+const R=n=>'₹'+n.toLocaleString('en-IN');
+const khel=[
+['खो-खो (बालक)',5001,3001,2001,'14-18 वर्ष','b',['श्री दिलीप सिंह बारला','श्री दिलीप सिंह बारला','श्री दिलीप सिंह बारला']],
+['खो-खो (बालिका)',5001,3001,2001,'14-18 वर्ष','b',['डॉ. ओमप्रकाश कोशिमा','श्री डी पी खरे','']],
+['कबड्डी (पुरुष)',5001,3001,2001,'19-35 वर्ष','a',['श्री चमन सिंह ठाकुर','श्री संतोष भुआर्य','श्री तरुण अमरिया']],
+['कबड्डी (महिला)',5001,3001,2001,'19-35 वर्ष','a',['डॉ दिवाकर भुआर्य','श्री गिरेन्द्र सुधाकर','श्री परमेश्वर लटिया']],
+['कबड्डी (बालक)',5001,3001,2001,'14-18 वर्ष, अविवाहित','b',['श्री जितेश ठाकुर','','']],
+['कबड्डी (बालिका)',5001,3001,2001,'14-18 वर्ष, अविवाहित','b',['श्री खम्महन गोआर्य','श्री भुजबल गौर','']],
+['रिले रेस (पुरुष)',3001,2001,1501,'18-35 वर्ष','a',['श्री के आर बढ़ई','','श्री वेद राम ठाकुर']],
+['रिले रेस (महिला)',3001,2001,1501,'18-35 वर्ष','a',['श्री सुनील भुआर्य','','']],
+['रिले रेस (बालक)',3001,2001,1501,'14-18 वर्ष','b',['','श्री ईशान्त खरे','']],
+['रिले रेस (बालिका)',3001,2001,1501,'14-18 वर्ष, अविवाहित','b',['श्री तुलाराम रावटे सोनारपाल बस्तर','','']],
+['दौड़ 400 मीटर (पुरुष)',3001,2001,1001,'19-35 वर्ष','a',['श्री भूपेन्द्र जामड़े','','श्री नागेंद्र पिस्दा']],
+['दौड़ 400 मीटर (महिला)',3001,2001,1001,'19-35 वर्ष','a',['श्री गिरिवर ठाकुर','श्री ओम प्रकाश भुआर्य','श्री नरेश रावटे']],
+['दौड़ 400 मीटर (बालक)',3001,2001,1001,'14-18 वर्ष','b',['श्री पुरन लाल पुसारिया','श्री सुरेश कुमार पुसरिया','श्री भुवन राना']],
+['दौड़ 400 मीटर (बालिका)',3001,2001,1001,'14-18 वर्ष','b',['श्री हीरालाल ठाकुर','श्री सुनील खरांशु','श्री टिकेश्वर रावटे']],
+['कुर्सी दौड़ (बालक)',1001,701,501,'','c',['रियांशी चुरेंद्र','','']],
+['कुर्सी दौड़ (बालिका)',1001,701,501,'','c',['श्री राम मिलन रावटे','श्री राम मिलन रावटे','श्री राम मिलन रावटे']]];
+const sans=[
+['सामूहिक नृत्य',5001,3001,2001,'आदिवासी लोक नृत्य','',['','श्री राकेश चनाप','']],
+['सुवा नृत्य',5001,3001,2001,'पारंपरिक','',['श्री संतोष कुमार चिरामन','','श्री आर के रावटे']],
+['एकल नृत्य',3001,2001,1001,'लोक नृत्य','',['श्री नीतीश रावटे','डॉ जितेंद्र मानकर','श्री शिव कुमार मसिया']],
+['हल्बा जनजाति के गीत / हल्बी में गीत',3001,2001,1001,'वाद्य यंत्र के साथ','',['','श्री संतोष देवहरे','श्री योगेश कुमार चिंदा']],
+['रंगोली',3001,2001,1001,'आदिवासी जीवनशैली','',['','','श्री दुष्यंत माहला']]];
+const mara=[5001,3001,2001,1501,1201,1001,801,701,601,501];
+const maraD=[['श्री योगेश रात्रे','','','','श्री नन्द कुमार रावटे','','','','','श्री कौशल सोम'],
+['','','श्रीमति लोचना रात्रे','','','श्रीमती तृप्ति सोम','श्री जितेंद्र राना','श्री कमलेश कुमार घरत','','श्री गिरधारी सहारा']];
+const pos=['प्रथम','द्वितीय','तृतीय','चतुर्थ','पंचम','षष्ठम','सप्तम','अष्टम','नवम','दशम'];
+const aw=[
+['उत्कृष्ट कृषक सम्मान','उन्नत कृषि कार्य में उत्कृष्ट योगदान देने वाले किसान भाई, जिन्होंने मेहनत, नवाचार और तकनीक से खेती को नई दिशा दी।'],
+['नवीन शासकीय सेवा','वर्ष 2025-26 में शासकीय सेवा में चयनित गौरव सदस्य, जिन्होंने लगन, परिश्रम और ईमानदारी से सफलता पाई।'],
+['युवा उद्यमी','व्यावसायिक क्षेत्र में नई ऊँचाइयाँ छूने वाले युवा उद्यमी, जो रोजगार सृजन और आर्थिक प्रगति में योगदान दे रहे हैं।'],
+['प्रतियोगी परीक्षाओं में सफल विद्यार्थी','IIT, JEE, NEET आदि प्रतियोगी परीक्षाओं में सफल विद्यार्थी, जो समाज के युवाओं के लिए प्रेरणा बने हैं।'],
+['युवा पेशेवर','निजी एवं बहुराष्ट्रीय कंपनियों में कार्यरत युवा पेशेवर, जो कौशल, अनुशासन और समर्पण से समाज का गौरव बढ़ा रहे हैं।'],
+['उत्कृष्ट समाज सेवा','समाज सेवा में उल्लेखनीय योगदान देने वाले सदस्य, जिन्होंने निःस्वार्थ सेवा और एकता से समाज को नई दिशा दी।'],
+['मेधावी विद्यार्थी','राज्य स्तर पर वर्ष 2026 में 10वीं/12वीं में सबसे अधिक अंक प्राप्त करने वाले समाज के विद्यार्थी।']];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const D=d=>d?`<small class="don">${esc(d)}</small>`:'<a class="don open" href="https://tiku0407.github.io/HYSM2026/" target="_blank" rel="noopener">प्रायोजक आमंत्रित</a>';
+const row=r=>`<tr><td>${esc(r[0])}${r[4]?` <span class="tag">${esc(r[4])}</span>`:''}</td>${[1,2,3].map(i=>`<td class="n"><b class="amt">${R(r[i])}</b>${D(r[6][i-1])}</td>`).join('')}</tr>`;
+const tot=a=>a.reduce((s,r)=>s+r[1]+r[2]+r[3],0);
+const kb=document.querySelector('#tKhel tbody');
+const groups=[['all','सभी'],['b','बालक / बालिका (14-18)'],['a','पुरुष / महिला'],['kho','खो-खो'],['kab','कबड्डी'],['rel','रिले रेस'],['400','400 मीटर'],['c','कुर्सी दौड़']];
+const match=(r,g)=>g==='all'||r[5]===g||(g==='kho'&&r[0].startsWith('खो'))||(g==='kab'&&r[0].startsWith('कबड्डी'))||(g==='rel'&&r[0].startsWith('रिले'))||(g==='400'&&r[0].includes('400'));
+const chips=document.getElementById('chips');
+let cur='all';try{cur=localStorage.getItem('hysm-chip')||'all'}catch(e){}
+if(!groups.some(g=>g[0]===cur))cur='all';
+const drawK=()=>{
+ chips.innerHTML=groups.map(g=>`<button class="chip" type="button" data-g="${g[0]}" aria-pressed="${g[0]===cur}">${g[1]}</button>`).join('');
+ const list=khel.filter(r=>match(r,cur));
+ kb.innerHTML=list.map(row).join('');
+};
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cur=b.dataset.g;try{localStorage.setItem('hysm-chip',cur)}catch(x){}drawK()});
+drawK();
+document.querySelector('#tSans tbody').innerHTML=sans.map(row).join('');
+document.getElementById('mgrid').innerHTML=['पुरुष हाफ मैराथन','महिला हाफ मैराथन'].map((t,k)=>`<div class="mcard"><h3>${t}</h3><ol>${mara.map((v,i)=>`<li><span>${pos[i]}${maraD[k][i]?`<small>${esc(maraD[k][i])}</small>`:'<a class="don open mo" href="https://tiku0407.github.io/HYSM2026/" target="_blank" rel="noopener">प्रायोजक आमंत्रित</a>'}</span><b>${R(v)}</b></li>`).join('')}</ol></div>`).join('');
+document.getElementById('aw').innerHTML=aw.map(a=>`<article><h3>${esc(a[0])}</h3><p>${esc(a[1])}</p></article>`).join('');
+const nComp=khel.length+sans.length+2;
+document.getElementById('stats').innerHTML=[
+[khel.length,'खेलकूद प्रतियोगिताएँ'],[sans.length,'सांस्कृतिक कार्यक्रम'],['3 दिन','28 से 30 दिसंबर'],[aw.length,'सम्मान श्रेणियाँ']
+].map(s=>`<div class="stat"><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
+/* उलटी गिनती — उद्घाटन 28 दिसंबर 2026, 10:00 IST */
+const start=Date.UTC(2026,11,28,4,30),end=Date.UTC(2026,11,30,14,30);
+const cd=document.getElementById('cd');
+const tick=()=>{const now=Date.now();
+ if(now>=end){cd.innerHTML='<div><b>धन्यवाद</b><span>महोत्सव सम्पन्न हुआ</span></div>';return}
+ if(now>=start){cd.innerHTML='<div><b>महोत्सव जारी है</b><span>दल्ली-राजहरा में पधारें</span></div>';return}
+ const d=start-now;document.getElementById('cdD').textContent=Math.floor(d/864e5);
+ document.getElementById('cdH').textContent=Math.floor(d/36e5)%24;document.getElementById('cdM').textContent=Math.floor(d/6e4)%60};
+tick();setInterval(tick,30000);
+document.getElementById('cp').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('abhayahalba@sbi');b.textContent='कॉपी हो गया ✓'}catch(x){const s=getSelection(),r=document.createRange();r.selectNodeContents(document.getElementById('upi'));s.removeAllRanges();s.addRange(r);b.textContent='चुना गया, कॉपी करें'}setTimeout(()=>b.textContent='कॉपी करें',2500)});
+}
+</script>
+</body>
+</html>
